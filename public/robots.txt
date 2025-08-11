@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://poisonhandsboxing.com/sitemap.xml
