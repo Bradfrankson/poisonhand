@@ -6,11 +6,6 @@ const Footer = () => {
       <div className="container mx-auto px-4">
         <div className="text-center">
           <div className="flex flex-col items-center mb-6">
-            <img 
-              src="/Poison Hands Boxing Academy Logo 2.png" 
-              alt="Poison Hands Boxing Academy Logo" 
-              className="h-16 w-auto mb-3 brightness-0 invert"
-            />
             <div className="font-bebas text-2xl font-bold tracking-tight">
               <span className="text-white">POISON</span>
               <span className="text-poison-red ml-2">HANDS</span>

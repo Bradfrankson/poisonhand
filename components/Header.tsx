@@ -47,11 +47,6 @@ const Header = () => {
           <div className="flex items-center justify-between h-16 md:h-20">
             {/* Logo */}
             <div className="flex items-center gap-3">
-              <img 
-                src="/Poison Hands Boxing Academy Logo 2.png" 
-                alt="Poison Hands Boxing Academy Logo" 
-                className="h-10 md:h-12 w-auto"
-              />
               <div className="font-bebas text-lg md:text-xl font-bold tracking-tight">
                 <span className="text-poison-black">POISON</span>
                 <span className="text-poison-red ml-1">HANDS</span>
