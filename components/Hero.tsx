@@ -37,8 +37,7 @@ const Hero = () => {
             </Button>
             <Button 
               size="lg" 
-              variant="outline" 
-              className="border-2 border-white text-white hover:bg-white hover:text-gray-900 text-base md:text-lg px-6 md:px-8 py-3 md:py-4 font-semibold"
+              className="bg-white text-gray-900 hover:bg-white/90 border-2 border-white text-base md:text-lg px-6 md:px-8 py-3 md:py-4 font-semibold"
               asChild
             >
               <a href="tel:3412479620">Call 341-247-9620</a>

@@ -15,10 +15,14 @@ const Payment = () => {
 
   const paymentOptions = [
     { label: 'Drop-In (All Ages)', amount: pricingData.dropIn.price },
-    { label: 'Youth 7-15 Monthly', amount: pricingData.youth[0].monthlyPrice },
-    { label: 'Youth 16-20 Monthly', amount: pricingData.youth[1].monthlyPrice },
-    { label: 'Adult 21-55 Monthly', amount: pricingData.adult[0].monthlyPrice },
-    { label: 'Adult 56+ Monthly', amount: pricingData.adult[1].monthlyPrice },
+    ...pricingData.youth.map((plan) => ({
+      label: `${plan.ageRange} Monthly`,
+      amount: plan.monthlyPrice,
+    })),
+    ...pricingData.adult.map((plan) => ({
+      label: `${plan.ageRange} Monthly`,
+      amount: plan.monthlyPrice,
+    })),
   ];
 
   const handleCopyCashtag = async () => {

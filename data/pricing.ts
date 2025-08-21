@@ -11,7 +11,7 @@ export const pricingData = {
       id: 'youth-16-20',
       ageRange: 'Age 16-20',
       monthlyPrice: 180,
-      description: 'Advanced technique and conditioning',
+      description: 'Technique and conditioning',
       popular: true
     }
   ],
@@ -20,7 +20,7 @@ export const pricingData = {
       id: 'adult-21-55',
       ageRange: 'Age 21-55',
       monthlyPrice: 200,
-      description: 'Full intensity training',
+      description: 'Adult training',
       popular: true
     },
     {
@@ -35,7 +35,7 @@ export const pricingData = {
     id: 'drop-in',
     name: 'Drop-In Session',
     price: 60,
-    description: 'All ages welcome - perfect for trying us out'
+    description: 'All ages welcome'
   }
 };
 

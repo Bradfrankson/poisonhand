@@ -5,7 +5,7 @@ const Benefits = () => {
   const benefits = [
     {
       icon: Target,
-      title: 'Hands-on Mitt Work',
+      title: 'Mitt Workk',
       description: 'Real technique, footwork, and defense training. Master the fundamentals with personalized pad work sessions.'
     },
     {

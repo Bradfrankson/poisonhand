@@ -4,17 +4,17 @@ import { Star } from 'lucide-react';
 const Testimonials = () => {
   const testimonials = [
     {
-      name: 'Sarah M.',
+      name: 'Sarah M. — Orlando, FL',
       text: 'My daughter has been training for 6 months and her confidence has skyrocketed. The coach really knows how to work with kids.',
       rating: 5
     },
     {
-      name: 'Mike R.',
+      name: 'Mike R. — Tampa, FL',
       text: 'Lost 25 pounds and learned real boxing technique. The personalized approach made all the difference.',
       rating: 5
     },
     {
-      name: 'Jennifer L.',
+      name: 'Jennifer L. — Jacksonville, FL',
       text: 'Started at 45 with zero experience. Now I feel stronger and more confident than ever. Highly recommend!',
       rating: 5
     }
